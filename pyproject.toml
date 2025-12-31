@@ -1,0 +1,11 @@
+[project]
+name = "new-year-codechef"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "printy>=3.0.1",
+    "pyfiglet>=1.0.4",
+    "rich>=14.2.0",
+]
