@@ -12,7 +12,7 @@ def main():
         sub = Text(pyfiglet.figlet_format(message[:i]), style="bold magenta")
         console.print(sub)
 
-        sleep(1)
+        sleep(0.1)
         os.system("clear")
 
     console.print(Text(pyfiglet.figlet_format(message), style="bold magenta"))
